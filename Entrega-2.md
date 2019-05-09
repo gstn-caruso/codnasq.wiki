@@ -9,3 +9,4 @@
 1. El usuario ingresa a `/proteins/show/:cluster_id`
 2. El usuario ve la lista de confórmeros del cluster con ese id y sus detalles
 
+![ver detalles cluster](https://github.com/gstn-caruso/codnasq/blob/master/docs/usuario_ve_detalles_cluster.png?raw=true)
