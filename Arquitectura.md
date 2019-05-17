@@ -1,0 +1,1 @@
+![](https://github.com/gstn-caruso/codnasq/raw/master/docs/arquitectura.jpg)
