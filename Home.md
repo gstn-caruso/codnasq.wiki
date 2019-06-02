@@ -6,6 +6,9 @@ Conformational diversity of Native State database Quaternary
 
 1. [Descargar la VM acá.](https://github.com/OpenSmalltalk/opensmalltalk-vm/releases/download/201901172323/squeak.cog.spur_linux64x64_201901172323.tar.gz)
 
+> El link es la VM para linux 64-bit, para otros sistemas operativos, [puede encontrarse acá](https://github.com/OpenSmalltalk/opensmalltalk-vm/releases), debes descargar la que se llame squeak.cog.spur_"TU SISTEMA OPERATIVO"_xxxx.tar.gz
+
+
 2. Desde una consola, clonar el repositorio de Cuis usando git.
 
 ```
