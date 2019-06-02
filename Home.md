@@ -40,15 +40,24 @@ Esto significa con `squeak`, ejecutamos `Cuis5.0-3720.image`.
 
 Esto nos va a abrir Cuis, y vamos a ver algo así:
 
+![Captura de pantalla de cuis](https://github.com/gstn-caruso/codnasq/blob/master/docs/setup-1.png)
+
 Primero cargamos Cuis-web (framework web usado para crear Codnasq)
 
+![Cargando cuis-web en cuis](https://github.com/gstn-caruso/codnasq/blob/master/docs/setup-2.gif)
+
 Luego podemos cargar el código de Codnasq
+
+![Cargando codnasq en cuis](https://github.com/gstn-caruso/codnasq/blob/master/docs/setup-3.gif)
 
 Y finalmente levantamos el servidor ejecutando, en un workspace (Click izquierdo en algún lado (menú del mundo) -> Open... -> Workspace)
 
 ```
 CuisWebApplication start
 ```
+
+![Captura de pantalla ejecutando codnasq](https://github.com/gstn-caruso/codnasq/blob/master/docs/setup-4.png)
+
 
 Y luego hacemos Do it (Ctrl+d ó click derecho -> Do it)
 
