@@ -20,13 +20,13 @@ git clone --depth 1 https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev.git
 1. Desde una consola, clonar el repositorio de cuis-web
 
 ```
-git clone --depth 1 git@github.com:gstn-caruso/cuis-web.git
+git clone --depth 1 https://github.com/gstn-caruso/cuis-web.git
 ```
 
 2. Luego, hay que hacer lo mismo para codnasq
 
 ```
-git clone --depth 1 git@github.com:gstn-caruso/codnasq.git
+git clone --depth 1 https://github.com/gstn-caruso/codnasq.git
 ```
 
 3. Finalmente hay que abrir cuis e instalar las dependencias.
