@@ -11,4 +11,4 @@
 2. En la tabla que muestra los conformeros que lo componen, puede seleccionar el PDB de cada uno.
 3. Es redirigido a la vista con el detalle del conformero, que muestra además los otros conformeros del mismo cluster y una vista 3D.
 
-![ver detalles cluster](https://github.com/gstn-caruso/codnasq/blob/master/docs/uc_entrega_3.jpg?raw=true?raw=true?raw=true)
+![ver detalles cluster](https://github.com/gstn-caruso/codnasq/blob/master/docs/uc_entrega_4.jpg?raw=true?raw=true?raw=true)
