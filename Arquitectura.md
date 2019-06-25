@@ -20,3 +20,7 @@ La persistencia de cada uno de estos objetos la manejamos mediante repositorios.
 La página del detalle de un Cluster es generada de la siguiente manera:
 
 ![recorrido cluster show request](https://github.com/gstn-caruso/codnasq/blob/master/docs/cluster_show.png?raw=true)
+
+La request es enviada a http://ufq.unq.edu.ar, url resuelta a un servidor dentro de la red de la UNQ, luego cuis-web renderiza la vista, envía el HTML y en los headers incluye información para que el cliente pueda realizar dos requests más para mostrar la vista 3D de los PDB superpuestos de los conformeros que componen el par máximo por RMSD.
+
+Los PDB son enviados también por cuis-web, dado que han sido alineados específicamente para cada comparación.
